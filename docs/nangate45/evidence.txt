@@ -1,0 +1,30 @@
+1b12b810bc7841ff73f5ed5d4b3343f2bd1eef9c4d11b46e6a431103e0783753  tiny_soc_nangate45.gds
+
+KLayout readback
+tiny_soc   65 cells   22 layers
+Bounding box in micrometres: (0,0;753.655,753.655)
+
+OpenROAD database and SPEF reload
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+Routed: 1
+Registers: 26111
+Clocked: 26111
+worst slack max 0.0241
+worst slack min 0.0576
+tns max 0.00
+[INFO PSM-0040] All shapes on net VDD are connected.
+[INFO PSM-0040] All shapes on net VSS are connected.
+
+OpenROAD detailed routing and extraction
+[INFO DRT-0199]   Number of violations = 0.
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+Design area 226215 um^2 41% utilization.
+
+Flat FreePDK45 DRC
+  960.7s Total violations: 5
+      5    <category>METAL5_ANTENNA</category>

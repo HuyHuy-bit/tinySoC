@@ -1,0 +1,31 @@
+[tasks]
+bmc
+cover
+
+[options]
+bmc: mode bmc
+bmc: depth 19
+cover: mode cover
+cover: depth 19
+
+[engines]
+smtbmc bitwuzla
+
+[script]
+read -formal fold_proof.sv
+read -formal fetch_stage.sv
+read -formal decode_stage.sv
+read -formal register_file.sv
+read -formal execute_stage.sv
+read -formal execute.sv
+read -formal core.sv
+prep -top fold_proof
+
+[files]
+dv/formal/fold_proof.sv
+src/fetch_stage.sv
+src/decode_stage.sv
+src/register_file.sv
+src/execute_stage.sv
+src/execute.sv
+src/core.sv

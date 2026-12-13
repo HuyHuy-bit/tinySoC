@@ -1,0 +1,34 @@
+[tasks]
+prove
+cover
+cover_ovf
+
+[options]
+prove: mode prove
+prove: depth 10
+cover: mode cover
+cover: depth 90
+cover_ovf: mode cover
+cover_ovf: depth 12
+
+[engines]
+smtbmc bitwuzla
+
+[script]
+read -formal serial_boot.sv
+hierarchy -top serial_boot
+proc
+expose serial_boot/w:sync serial_boot/w:prev_sck serial_boot/w:loading serial_boot/w:overflow serial_boot/w:bits
+read -formal boot_sva.sv
+prove: read -formal boot_formal.sv
+cover: read -formal boot_formal.sv
+cover_ovf: read -formal boot_formal_ovf.sv
+prove: prep -top boot_formal
+cover: prep -top boot_formal
+cover_ovf: prep -top boot_formal_ovf
+
+[files]
+dv/formal/boot_formal.sv
+dv/formal/boot_formal_ovf.sv
+dv/sva/boot_sva.sv
+src/serial_boot.sv

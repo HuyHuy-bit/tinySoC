@@ -1,0 +1,37 @@
+{
+    "DESIGN_NAME": "tiny_soc",
+    "VERILOG_FILES": [
+        "dir::src/decode_stage.sv",
+        "dir::src/register_file.sv",
+        "dir::src/execute.sv",
+        "dir::src/execute_stage.sv",
+        "dir::src/fetch_stage.sv",
+        "dir::src/tiny_pio.sv",
+        "dir::src/core.sv",
+        "dir::src/serial_boot.sv",
+        "dir::src/tiny_soc.sv",
+        "dir::src/word_bank.sv"
+    ],
+    "VERILOG_DEFINES": ["SKY130_SRAM"],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 20,
+    "STA_CORNERS": ["nom_tt_025C_1v80"],
+    "FP_SIZING": "absolute",
+    "DIE_AREA": [0, 0, 1160, 1080],
+    "PL_TARGET_DENSITY_PCT": 55,
+    "PDN_MACRO_CONNECTIONS": [".*mem VPWR VGND vccd1 vssd1"],
+    "MACROS": {
+        "sky130_sram_1kbyte_1rw1r_32x256_8": {
+            "instances": {
+                "even.mem": {"location": [45, 630], "orientation": "N"},
+                "odd.mem": {"location": [635, 630], "orientation": "N"},
+                "ram.mem": {"location": [340, 45], "orientation": "N"}
+            },
+            "vh": ["dir::macro/*.vh"],
+            "gds": ["dir::macro/*.gds"],
+            "lef": ["dir::macro/*.lef"],
+            "lib": {"nom_tt_025C_1v80": ["dir::macro/*.lib"]},
+            "spice": ["dir::macro/*.spice"]
+        }
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "DESIGN_NAME": "tiny_soc",
+    "VERILOG_FILES": ["dir::src/*.sv"],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 20,
+    "FP_CORE_UTIL": 40,
+    "PL_TARGET_DENSITY_PCT": 52
+}

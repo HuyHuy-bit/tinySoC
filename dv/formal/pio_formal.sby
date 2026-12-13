@@ -1,0 +1,27 @@
+[tasks]
+prove
+cover
+
+[options]
+prove: mode prove
+cover: mode cover
+cover: depth 25
+
+[engines]
+prove: abc pdr
+cover: smtbmc bitwuzla
+
+[script]
+read -formal tiny_pio.sv
+hierarchy -top tiny_pio
+proc
+expose tiny_pio/w:running tiny_pio/w:pc tiny_pio/w:divider tiny_pio/w:phase tiny_pio/w:delay_left tiny_pio/w:count tiny_pio/w:tx tiny_pio/w:rx tiny_pio/w:insn
+read -formal pio_sva.sv
+read -formal pio_formal.sv
+prep -top pio_formal
+prove: memory_map
+
+[files]
+dv/formal/pio_formal.sv
+dv/sva/pio_sva.sv
+src/tiny_pio.sv

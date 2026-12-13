@@ -1,0 +1,10 @@
+/build/
+/docs_plan/
+.history_sta
+.ruff_cache/
+.DS_Store
+*.swp
+*.vcd
+*.log
+__pycache__/
+*.pyc

@@ -1,0 +1,50 @@
+Startpoint: _216054_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _216179_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.4222    0.4222   clock network delay (propagated)
+   0.0000    0.4222 ^ _216054_/CK (DFF_X1)
+   0.1057    0.5278 ^ _216054_/Q (DFF_X1)
+   0.0260    0.5538 ^ rebuffer12982/Z (BUF_X2)
+   0.0248    0.5786 ^ place11512/Z (BUF_X4)
+   0.0677    0.6463 v _108751_/Z (MUX2_X1)
+   0.0600    0.7064 v _108752_/Z (XOR2_X2)
+   0.0304    0.7368 v place10943/Z (BUF_X2)
+   0.0381    0.7749 v _108754_/ZN (XNOR2_X2)
+   0.0307    0.8056 v place10816/Z (BUF_X4)
+   0.0540    0.8596 ^ _108776_/ZN (NOR3_X4)
+   0.0358    0.8954 ^ _108777_/ZN (AND2_X4)
+   0.0157    0.9111 v _108817_/ZN (AOI21_X4)
+   0.0404    0.9515 ^ _108818_/ZN (OAI21_X4)
+   0.0207    0.9722 v _108819_/ZN (AOI21_X4)
+   0.0259    0.9982 v rebuffer13013/Z (BUF_X4)
+   0.0322    1.0304 ^ _109050_/ZN (OAI21_X2)
+   0.0425    1.0728 ^ _109051_/ZN (XNOR2_X2)
+   0.0187    1.0916 v _109053_/ZN (OAI21_X1)
+   0.0553    1.1469 ^ _109054_/ZN (NOR3_X1)
+   0.0233    1.1701 v _109057_/ZN (OAI21_X1)
+   0.0452    1.2154 ^ _109058_/ZN (AOI21_X2)
+   0.0255    1.2408 v _111098_/ZN (OAI21_X1)
+   0.0497    1.2905 ^ _111099_/ZN (AOI21_X1)
+   0.0214    1.3119 v _111123_/ZN (NAND3_X1)
+   0.0000    1.3120 v _216179_/D (DFF_X1)
+             1.3120   data arrival time
+
+   1.0000    1.0000   clock clk (rise edge)
+   0.4243    1.4243   clock network delay (propagated)
+  -0.0500    1.3743   clock uncertainty
+   0.0000    1.3743   clock reconvergence pessimism
+             1.3743 ^ _216179_/CK (DFF_X1)
+  -0.0382    1.3361   library setup time
+             1.3361   data required time
+-------------------------------------------------------------
+             1.3361   data required time
+            -1.3120   data arrival time
+-------------------------------------------------------------
+             0.0241   slack (MET)
+
+
